@@ -1,110 +1,107 @@
+# Credit Card Fraud Detection
 
+A machine learning project that detects fraudulent credit card transactions using supervised learning techniques. The project includes data preprocessing, exploratory data analysis (EDA), feature engineering, model training, evaluation, and business insights through data visualization.
 
-**Loan Approval Prediction System**
+## Overview
 
----
+Credit card fraud causes significant financial losses for banks and customers. This project builds a fraud detection pipeline that analyzes historical transaction data and predicts whether a transaction is fraudulent. Multiple machine learning models are trained and compared to identify the best-performing classifier.
 
-### 📖 Description
+## Features
 
-This project aims to predict whether a loan application will be **approved or rejected** based on applicant details like income, credit history, employment status, and loan amount.
+* Data cleaning and preprocessing
+* Exploratory Data Analysis (EDA)
+* Handling class imbalance
+* Feature engineering
+* Fraud detection using multiple ML algorithms
+* Model evaluation using standard classification metrics
+* Feature importance analysis
+* Visualizations for fraud patterns
 
-It is a **classification problem**, where the output is:
+## Dataset
 
-* `1 → Loan Approved`
-* `0 → Loan Rejected`
+The dataset contains historical credit card transactions with the following information:
 
----
+* Transaction Amount
+* Transaction Time
+* Customer Features
+* Transaction Features
+* Fraud Label (0 = Legitimate, 1 = Fraud)
 
-### 🎯 Objective
+> **Note:** Fraudulent transactions are highly imbalanced compared to legitimate transactions.
 
-To build a machine learning model that helps banks or financial institutions **automatically decide loan eligibility**, reducing manual work and improving decision accuracy.
+## Machine Learning Models
 
----
+The following models are implemented and compared:
 
-### 📊 Dataset Description
+* Logistic Regression
+* Decision Tree Classifier
+* Random Forest Classifier
 
-Typical features used:
+## Evaluation Metrics
 
-* **ApplicantIncome** → Income of applicant
-* **CoapplicantIncome** → Income of co-applicant
-* **LoanAmount** → Requested loan amount
-* **Loan_Amount_Term** → Duration of loan
-* **Credit_History** → 0 or 1 (important feature)
-* **Gender** → Male/Female
-* **Married** → Yes/No
-* **Education** → Graduate/Not Graduate
-* **Self_Employed** → Yes/No
-* **Property_Area** → Urban/Semiurban/Rural
+Models are evaluated using:
 
-**Target Variable:**
+* Accuracy
+* Precision
+* Recall
+* F1-Score
+* ROC-AUC Score
+* Confusion Matrix
 
-* **Loan_Status** → Approved (Y) / Not Approved (N)
+## Technologies Used
 
----
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Matplotlib
+* Seaborn
+* Jupyter Notebook
 
-### ⚙️ ML Pipeline (What you do step-by-step)
+## Project Structure
 
-1. **Data Collection**
+```text
+Credit-Card-Fraud-Detection/
+│
+├── data/
+│   └── creditcard.csv
+│
+├── notebooks/
+│   └── fraud_detection.ipynb
+│
+├── images/
+│
+├── requirements.txt
+├── README.md
+└── LICENSE
+```
 
-   * Use dataset (Kaggle Loan Prediction dataset)
+## Workflow
 
-2. **Data Preprocessing**
+1. Load and inspect the dataset.
+2. Clean and preprocess the data.
+3. Perform exploratory data analysis.
+4. Handle class imbalance.
+5. Train multiple machine learning models.
+6. Evaluate model performance.
+7. Compare results and identify the best model.
+8. Visualize fraud trends and feature importance.
 
-   * Handle missing values (mean/mode)
-   * Convert categorical → numerical (Label Encoding / One-Hot)
-   * Feature scaling (if needed)
+## Results
 
-3. **Exploratory Data Analysis (EDA)**
+* Successfully trained multiple classification models for fraud detection.
+* Compared models using Precision, Recall, F1-Score, and ROC-AUC.
+* Generated visualizations to understand fraudulent transaction patterns.
+* Identified the best-performing model for fraud prediction.
 
-   * Check distributions
-   * Find important features (credit history is key)
+## Future Improvements
 
-4. **Train-Test Split**
+* Implement XGBoost and LightGBM.
+* Perform hyperparameter tuning.
+* Deploy the model using FastAPI or Flask.
+* Add real-time fraud prediction.
+* Explain predictions using SHAP.
 
-   * Usually 80% train, 20% test
+## Tech Stack
 
-5. **Model Building**
-   Use multiple models:
-
-   * Logistic Regression
-   * Decision Tree
-   * Random Forest
-   * SVM
-
-6. **Hyperparameter Tuning**
-
-   * Improve performance (GridSearchCV / RandomSearch)
-
-7. **Model Evaluation**
-
-   * Accuracy
-   * Confusion Matrix
-   * Precision / Recall
-
-8. **Prediction**
-
-   * Input new applicant data → predict approval
-
----
-
-### 🧠 Key Insight
-
-* **Credit History** is the most important factor
-* Higher income + lower loan amount → higher chances
-* Stable employment improves approval probability
-
----
-
-### 🚀 Applications
-
-* Banking systems
-* Loan approval automation
-* Risk assessment systems
-
-
-# Loan-Prediction
-# SreeHarshitha-12-loan_prediction
-# loan
-# loan_prediction
-
-# laon
+**Python • Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn**
